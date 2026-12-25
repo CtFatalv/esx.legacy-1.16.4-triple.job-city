@@ -12,7 +12,7 @@ local function lookup(locale, key)
 end
 
 function _L(key)
-    local lang = GetConvar("illenium-appearance:locale", "en")
+    local lang = GetConvar("illenium-appearance:locale", "fr")
     local value = lookup(Locales[lang], key)
     if value == nil and lang ~= "en" then
         value = lookup(Locales["en"], key)

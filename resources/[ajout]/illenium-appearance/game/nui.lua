@@ -17,7 +17,7 @@ local function mergeLocale(base, override)
 end
 
 RegisterNUICallback("appearance_get_locales", function(_, cb)
-    local lang = GetConvar("illenium-appearance:locale", "en")
+    local lang = GetConvar("illenium-appearance:locale", "fr")
     local selected = Locales[lang] and Locales[lang].UI
     -- Keys missing from a partial translation fall back to English
     cb((lang ~= "en" and selected) and mergeLocale(Locales.en.UI, selected) or Locales.en.UI)
