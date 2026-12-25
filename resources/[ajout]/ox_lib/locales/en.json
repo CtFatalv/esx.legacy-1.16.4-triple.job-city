@@ -1,0 +1,57 @@
+{
+  "language": "English",
+  "settings": "Paramètres",
+  "ui": {
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "confirm": "Confirmer",
+    "more": "Plus...",
+    "settings": {
+      "locale": "Changer de langue",
+      "locale_description": "Langue actuelle : ${language} (%s)",
+      "notification_audio": "Son des notifications",
+      "notification_position": "Position des notifications"
+    },
+    "position": {
+      "bottom": "Bas",
+      "bottom-left": "Bas à gauche",
+      "bottom-right": "Bas à droite",
+      "center-left": "Centre gauche",
+      "center-right": "Centre droite",
+      "top": "Haut",
+      "top-left": "Haut à gauche",
+      "top-right": "Haut à droite"
+    }
+  },
+  "session": {
+    "verification_failed": "Impossible de vérifier votre compte. Veuillez réessayer.",
+    "verification_error": "Échec de la vérification de la connexion pour %s [%d]."
+  },
+  "ban": {
+    "notice": "Vous avez été banni.",
+    "issued_on": "Bannissement émis le %s UTC.",
+    "issued": "${ban.notice}\n${ban.issued_on}",
+    "multiple": "Vous avez %d bannissements actifs.\n${ban.issued_on}",
+    "permanent": "Votre bannissement est permanent.",
+    "expires": "Votre bannissement expire le %s UTC."
+  },
+  "security": {
+    "unsafe_convars": "Détection de %d valeurs de convars non sécurisées.^0\n%s\n^0Consultez ^4https://docs.fivem.net/docs/server-manual/server-commands/^0 pour plus de détails.",
+    "recommended_value": "^3• %s %s ^2(recommandé : %s)",
+    "recommended_minimum": "^3• %s %s ^2(minimum recommandé : %s)",
+    "invalid_state": "Tentative de définition d'un état invalide.",
+    "invalid_state_log": "Exclusion de %d du serveur - ${security.invalid_state}\n  - %s.%s = %s"
+  },
+  "dependencies": {
+    "invalid_range": "La ressource '%s' dépend d'une syntaxe semver invalide (reçu : %s).",
+    "invalid_version": "La version de la ressource '%s' n'est pas une syntaxe semver valide (reçu : %s).",
+    "incompatible_version": "La ressource '%s' v%s ne satisfait pas l'exigence de version pour '%s' (attendu : %s)."
+  },
+  "open_radial_menu": "Ouvrir le menu radial",
+  "cancel_progress": "Annuler la barre de progression actuelle",
+  "txadmin_announcement": "Annonce du serveur par %s",
+  "txadmin_dm": "Message privé de %s",
+  "txadmin_warn": "Vous avez reçu un avertissement de %s",
+  "txadmin_warn_content": "%s  \nID de l'action : %s",
+  "txadmin_scheduledrestart": "Redémarrage planifié"
+}

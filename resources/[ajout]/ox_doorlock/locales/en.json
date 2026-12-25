@@ -1,0 +1,18 @@
+{
+  "unlocked_door": "Porte déverrouillée",
+  "locked_door": "Porte verrouillée",
+  "lock_door": "[E] Verrouiller la porte",
+  "unlock_door": "[E] Déverrouiller la porte",
+  "door_lock": "Serrure de porte",
+  "passcode": "Code d'accès",
+  "lockpick_broke": "Votre outil de crochetage s'est cassé",
+  "pick_lock": "Crocheter la serrure",
+  "add_lock": "Ajouter un verrou",
+  "edit_lock": "Modifier le verrou",
+  "remove_lock": "Supprimer le verrou",
+  "cannot_unlock": "Impossible de déverrouiller la porte",
+  "cannot_lock": "Impossible de verrouiller la porte",
+  "create_modify_lock": "Créer un verrou de porte ou modifier un verrou existant",
+  "add_door_textui": "**Créer une nouvelle porte**  \nInteragir avec [LMB]  \nAnnuler avec [RMB]",
+  "command_closest": "Ouvrir l'interface directement sur le verrou le plus proche"
+}
